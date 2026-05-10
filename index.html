@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html class="dark bg-gradient-to-br from-gray-900 to-slate-900 text-white lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر مجوهرات راقي</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-4 px-6 flex justify-between items-center">
+        <div class="text-2xl font-bold text-indigo-700">متجر مجوهرات راقي</div>
+        <nav class="flex items-center space-x-4 space-x-reverse">
+            <div class="relative">
+                <input type="text" placeholder="ابحث عن مجوهرات..." class="py-2 px-4 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <button class="absolute left-2 top-1/2 -translate-y-1/2 text-gray-500 hover:text-indigo-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </button>
+            </div>
+            <button class="text-gray-600 hover:text-indigo-700 p-2 rounded-full hover:bg-gray-100">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 0a2 2 0 100 4 2 2 0 000-4z" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Text -->
+    <section class="text-center py-16 bg-gradient-to-r from-indigo-500 to-purple-600 text-white">
+        <h1 class="text-5xl font-bold mb-4">اكتشف فخامة لا مثيل لها</h1>
+        <p class="text-xl">مجموعتنا المختارة بعناية من المجوهرات الراقية تنتظرك.</p>
+    </section>
+
+    <!-- Product Cards Grid -->
+    <section class="container mx-auto py-12 px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Product Card 1 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+                <img src="https://via.placeholder.com/400x300/F0F8FF/808080?text=خاتم+ألماس" alt="خاتم ألماس" class="w-full h-48 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-2">خاتم ألماس فاخر</h3>
+                    <p class="text-gray-700 text-lg mb-4">SAR 15,000</p>
+                    <button class="bg-indigo-600 text-white py-2 px-6 rounded-full hover:bg-indigo-700 transition duration-300">أضف إلى السلة</button>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+                <img src="https://via.placeholder.com/400x300/F0F8FF/808080?text=قلادة+ذهب" alt="قلادة ذهب" class="w-full h-48 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-2">قلادة ذهب عيار 24</h3>
+                    <p class="text-gray-700 text-lg mb-4">SAR 8,500</p>
+                    <button class="bg-indigo-600 text-white py-2 px-6 rounded-full hover:bg-indigo-700 transition duration-300">أضف إلى السلة</button>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+                <img src="https://via.placeholder.com/400x300/F0F8FF/808080?text=أقراط+لؤلؤ" alt="أقراط لؤلؤ" class="w-full h-48 object-cover">
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-semibold mb-2">أقراط لؤلؤ طبيعي</h3>
+                    <p class="text-gray-700 text-lg mb-4">SAR 3,200</p>
+                    <button class="bg-indigo-600 text-white py-2 px-6 rounded-full hover:bg-indigo-700 transition duration-300">أضف إلى السلة</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-6 mt-12">
+        <p class="text-sm">✨ Powered by Brando AI</p>
+    </footer>
+
+</body>
+</html>
